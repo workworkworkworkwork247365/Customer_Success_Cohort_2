@@ -1,4 +1,4 @@
-# Customer Success Request Navigator
+# Digital Services Request Navigator
 
 Interactive static HTML request-routing prototype for AI Activation Days 12–13.
 
